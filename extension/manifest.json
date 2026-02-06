@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Productivity Agent",
+  "version": "1.0.0",
+  "description": "Track browser activity and get AI-powered productivity advice",
+  "permissions": [
+    "tabs",
+    "windows",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost:8787/*",
+    "ws://localhost:8787/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
+
+

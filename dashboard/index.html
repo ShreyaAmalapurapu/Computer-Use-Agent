@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productivity Agent Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📊 Productivity Agent</h1>
+      <button id="refreshBtn" class="btn-secondary">Refresh</button>
+    </header>
+
+    <div class="section">
+      <h2>Forgotten Tabs</h2>
+      <p class="subtitle">Tabs open >48h, inactive >24h, low focus time</p>
+      <div id="forgottenTabs" class="tabs-list">
+        <div class="loading">Loading...</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Top Domains by Time</h2>
+      <div id="topDomains" class="domains-list">
+        <div class="loading">Loading...</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>AI Advice</h2>
+      <button id="generateAdviceBtn" class="btn-primary">Generate Advice</button>
+      <div id="advice" class="advice-container">
+        <p class="hint">Click "Generate Advice" to get AI-powered recommendations</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
